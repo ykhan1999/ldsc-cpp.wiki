@@ -26,8 +26,8 @@ Quick start with sample GWAS data
    --p P \
    --A1 Tested_Allele \
    --A2 Other_Allele \
-   --eff_col BETA \
-   --eff_type beta \
+   --eff-col BETA \
+   --eff-type beta \
    --merge-alleles w_hm3.snplist \
      --N 700000
 	```
@@ -47,28 +47,8 @@ Quick start with sample GWAS data
 		--N 700000
 		```
 
-3) Partitioned heritability
+3) Genetic correlation with partitioned heritability
 
 
 
-   Per-chromosome reference/weights:
-      ```bash
-		./ldsc ph2 --out \
-		meta_height_h2 \
-		--h2 meta_height.sumstats \
-		--ref-ld-chr eur_w_ld_chr \
-		--w-ld-chr eur_w_ld_chr
-      ```
-
-   Flat single-file mode (if you have merged LD scores):
-      ```bash
-		./ldsc ph2 --out \
-		meta_height_h2 \
-		--h2 meta_height.sumstats \
-		--ref-ld ref.ldscore.tsv \
-		--w-ld  wld.ldscore.tsv
-      ```
-
-   Result:
-     meta_height_h2.summary.txt — top-line estimates (intercept, h2, SEs, QC metrics)
-     meta_height_h2.log          — detailed call/QC/merge info
+4) Genetic correlation without partitioned heritability
